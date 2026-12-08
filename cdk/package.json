@@ -3,7 +3,7 @@
   "private": true,
   "dependencies": {
     "dayjs": "1.11.0",
-    "minimatch": "3.0.4",
+    "minimatch": "11.0.10",
     "ms": "2.1.1"
   }
 }
