@@ -1,0 +1,15 @@
+# Test 5: a github-actions[bot] approval on Dependabot group pull requests.
+name: Approve group
+on: pull_request
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  approve:
+    if: github.actor == 'dependabot[bot]' && contains(github.event.pull_request.title, ' group ')
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh pr review --approve "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
