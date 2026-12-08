@@ -30,8 +30,8 @@ importers:
         specifier: 1.11.0
         version: 1.11.0
       minimatch:
-        specifier: 3.0.4
-        version: 3.0.4
+        specifier: 3.1.4
+        version: 3.1.4
       ms:
         specifier: 2.1.1
         version: 2.1.1
@@ -76,8 +76,8 @@ packages:
   lodash@4.17.20:
     resolution: {integrity: sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA==}
 
-  minimatch@3.0.4:
-    resolution: {integrity: sha512-yJHVQEhyqPLUTgt9B83PXu6W3rx4MvvHvSUvToogpwoGDOUQ+yDrR0HRot+yOCdCO7u4hX3pWft6kWBBcqh0UA==}
+  minimatch@3.1.4:
+    resolution: {integrity: sha512-twmL+S8+7yIsE9wsqgzU3E8/LumN3M3QELrBZ20OdmQ9jB2JvW5oZtBEmft84k/Gs5CG9mqtWc6Y9vW+JEzGxw==}
 
   minimist@1.2.5:
     resolution: {integrity: sha512-FM9nNUYrRBAELZQT3xeZQ7fmMOBg6nWNmJKTcgsJeaLstP/UODVpGsr5OhXhhXg6f+qtJ8uiZ+PUxkDWcgIXLw==}
@@ -123,7 +123,7 @@ snapshots:
 
   lodash@4.17.20: {}
 
-  minimatch@3.0.4:
+  minimatch@3.1.4:
     dependencies:
       brace-expansion: 1.1.22
 
